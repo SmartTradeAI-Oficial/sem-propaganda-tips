@@ -1,15 +1,9 @@
 [
   {
-    "casa": "Fluminense FC",
-    "fora": "Cruzeiro EC",
-    "data": "2026-11-27T23:00:00Z",
-    "previsao": "Fluminense FC"
-  },
-  {
     "casa": "Botafogo FR",
     "fora": "EC Bahia",
     "data": "2026-11-29T00:00:00Z",
-    "previsao": "Botafogo FR"
+    "previsao": "Empate"
   },
   {
     "casa": "Coritiba FBC",
@@ -33,7 +27,7 @@
     "casa": "SC Internacional",
     "fora": "RB Bragantino",
     "data": "2026-11-29T21:30:00Z",
-    "previsao": "SC Internacional"
+    "previsao": "Empate"
   },
   {
     "casa": "Mirassol FC",
@@ -46,5 +40,65 @@
     "fora": "CR Vasco da Gama",
     "data": "2026-11-29T22:30:00Z",
     "previsao": "CA Mineiro"
+  },
+  {
+    "casa": "CA Paranaense",
+    "fora": "São Paulo FC",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "CA Paranaense"
+  },
+  {
+    "casa": "EC Bahia",
+    "fora": "CA Mineiro",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "Empate"
+  },
+  {
+    "casa": "RB Bragantino",
+    "fora": "Fluminense FC",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "Empate"
+  },
+  {
+    "casa": "Cruzeiro EC",
+    "fora": "SC Internacional",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "Empate"
+  },
+  {
+    "casa": "CR Flamengo",
+    "fora": "Chapecoense AF",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "CR Flamengo"
+  },
+  {
+    "casa": "Grêmio FBPA",
+    "fora": "Mirassol FC",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "Empate"
+  },
+  {
+    "casa": "SE Palmeiras",
+    "fora": "Coritiba FBC",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "SE Palmeiras"
+  },
+  {
+    "casa": "Clube do Remo",
+    "fora": "SC Corinthians Paulista",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "Empate"
+  },
+  {
+    "casa": "Santos FC",
+    "fora": "Botafogo FR",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "Santos FC"
+  },
+  {
+    "casa": "CR Vasco da Gama",
+    "fora": "EC Vitória",
+    "data": "2026-12-03T00:30:00Z",
+    "previsao": "CR Vasco da Gama"
   }
 ]
