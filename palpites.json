@@ -1,27 +1,9 @@
 [
   {
-    "casa": "Botafogo FR",
-    "fora": "EC Bahia",
-    "data": "2026-11-29T00:00:00Z",
-    "previsao": "Empate"
-  },
-  {
-    "casa": "Coritiba FBC",
-    "fora": "CR Flamengo",
-    "data": "2026-11-29T19:00:00Z",
-    "previsao": "CR Flamengo"
-  },
-  {
-    "casa": "EC Vitória",
-    "fora": "Santos FC",
-    "data": "2026-11-29T19:00:00Z",
-    "previsao": "EC Vitória"
-  },
-  {
     "casa": "SC Corinthians Paulista",
     "fora": "Grêmio FBPA",
     "data": "2026-11-29T21:30:00Z",
-    "previsao": "Empate"
+    "previsao": "SC Corinthians Paulista"
   },
   {
     "casa": "SC Internacional",
@@ -33,7 +15,7 @@
     "casa": "Mirassol FC",
     "fora": "CA Paranaense",
     "data": "2026-11-29T21:30:00Z",
-    "previsao": "Mirassol FC"
+    "previsao": "Empate"
   },
   {
     "casa": "CA Mineiro",
@@ -45,19 +27,19 @@
     "casa": "CA Paranaense",
     "fora": "São Paulo FC",
     "data": "2026-12-03T00:30:00Z",
-    "previsao": "CA Paranaense"
+    "previsao": "Empate"
   },
   {
     "casa": "EC Bahia",
     "fora": "CA Mineiro",
     "data": "2026-12-03T00:30:00Z",
-    "previsao": "Empate"
+    "previsao": "EC Bahia"
   },
   {
     "casa": "RB Bragantino",
     "fora": "Fluminense FC",
     "data": "2026-12-03T00:30:00Z",
-    "previsao": "Empate"
+    "previsao": "RB Bragantino"
   },
   {
     "casa": "Cruzeiro EC",
@@ -93,12 +75,12 @@
     "casa": "Santos FC",
     "fora": "Botafogo FR",
     "data": "2026-12-03T00:30:00Z",
-    "previsao": "Santos FC"
+    "previsao": "Empate"
   },
   {
     "casa": "CR Vasco da Gama",
     "fora": "EC Vitória",
     "data": "2026-12-03T00:30:00Z",
-    "previsao": "CR Vasco da Gama"
+    "previsao": "Empate"
   }
 ]
